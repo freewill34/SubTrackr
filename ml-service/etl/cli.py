@@ -22,6 +22,8 @@ from .config import ETLConfig, FeatureStoreType, PipelineSchedule
 from .pipeline import ETLPipeline, PipelineResult
 
 
+import utils.transport
+import utils.session
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="subtrackr-etl", description=__doc__.splitlines()[0])
     parser.add_argument("--config", help="JSON file with ETLConfig overrides")
